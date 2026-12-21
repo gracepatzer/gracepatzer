@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-I'm a master's student in forensic chemistry. My research interests are computational chemistry, spectroscopy, and seized-drug analysis.
+I'm a master's student in forensic science. My research interests are computational chemistry, spectroscopy, and trace evidence.
 
-I also write software, mostly native Mac apps built for my own research and coursework.
+I also write software, mostly native Mac apps built for my own research and coursework! :)
 
 ### Software
 
@@ -16,7 +16,7 @@ I also write software, mostly native Mac apps built for my own research and cour
 | Iterum | Study app | macOS |
 | Organizer | Research hub for computational chemistry jobs | macOS |
 | Aliquot | Lab-prep assistant with a searchable chemical inventory | macOS |
-| ClaudeDo | To-do app with Claude built in | iOS,&nbsp;macOS |
+| ADHDo | No-hassle, UI friendly to-do list from the menu bar | macOS |
 | Flightline | Job queue for a lab's quantum-chemistry calculations | Windows |
 
 Source for these is currently private.
