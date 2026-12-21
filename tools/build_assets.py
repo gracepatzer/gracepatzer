@@ -42,15 +42,16 @@ ROLE = "MS student · forensic chemistry"
 # height, half-width, label). Labelled peaks are annotated like assignments.
 PEAKS = [
     (60, 15, 9, None),
-    (214, 78, 11, "Computational chemistry"),
+    (214, 96, 11, "Mac software"),
     (258, 29, 9, None),
     (368, 20, 15, None),
-    (540, 124, 10, "Spectroscopy"),
-    (582, 40, 8, None),
-    (640, 16, 16, None),
-    (742, 104, 10, "Seized-drug analysis"),
-    (822, 24, 10, None),
-    (912, 62, 11, "Mac software"),
+    (500, 66, 11, "Python projects"),
+    (543, 26, 8, None),
+    (622, 16, 16, None),
+    (730, 126, 10, "Computational chemistry"),
+    (772, 40, 8, None),
+    (842, 22, 10, None),
+    (912, 80, 11, "Academic aids"),
     (962, 18, 8, None),
 ]
 

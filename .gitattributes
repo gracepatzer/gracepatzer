@@ -1,3 +1,0 @@
-# Keep the asset build script out of GitHub's language stats, so the profile
-# card for this repo isn't labelled "Python".
-tools/** linguist-vendored
