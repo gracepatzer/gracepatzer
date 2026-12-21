@@ -1,0 +1,4 @@
+# Downloaded font used by tools/build_assets.py
+.cache/
+.DS_Store
+__pycache__/
