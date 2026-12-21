@@ -36,7 +36,7 @@ from fontTools.varLib import instancer
 
 # ── What the banner says ────────────────────────────────────────────────────
 NAME = "Grace Patzer"
-ROLE = "MS student · forensic chemistry"
+ROLE = "Grad student · forensic science"
 
 # The trace is the sum of these peaks: (position along a 988-unit axis,
 # height, half-width, label). Labelled peaks are annotated like assignments.
