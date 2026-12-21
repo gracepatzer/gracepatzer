@@ -35,7 +35,9 @@ NAME = "Grace Patzer"
 ROLE = "MS student · forensic chemistry"
 PHRASES = [
     "computational chemistry + spectroscopy",
-    "seized-drug analysis",
+    # Typed letter by letter, so check what each phrase spells on the way:
+    # "analysis" briefly reads as something else, hence "chemistry" here.
+    "seized-drug chemistry",
     "building Mac apps for the lab",
     "probably waiting on a calculation",
 ]

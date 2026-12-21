@@ -6,7 +6,7 @@
   <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-    <img src="assets/typing-light.svg" width="620" alt="Computational chemistry + spectroscopy, seized-drug analysis, building Mac apps for the lab.">
+    <img src="assets/typing-light.svg" width="620" alt="Computational chemistry + spectroscopy, seized-drug chemistry, building Mac apps for the lab.">
   </picture>
 </div>
 
