@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Grace Patzer. Gradute Student, Forensic Science. A line spectrum whose peaks are labelled Mac apps, Python projects, computational chemistry and academic software.">
+    <img src="assets/banner-light.svg" width="100%" alt="Grace Patzer. Graduate Student, Forensic Science. A line spectrum whose peaks are labelled Mac apps, Python projects, computational chemistry and academic software.">
   </picture>
 </p>
 
