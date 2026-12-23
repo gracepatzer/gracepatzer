@@ -29,22 +29,22 @@ from xml.sax.saxutils import escape
 
 # ── What the banner says ────────────────────────────────────────────────────
 NAME = "Grace Patzer"
-ROLE = "Grad student · forensic science"
+ROLE = "Graduate student · Forensic Science"
 
 # The trace is the sum of these peaks: (position along a 988-unit axis,
 # height, half-width, label). Labelled peaks are annotated like assignments.
 PEAKS = [
     (60, 15, 9, None),
-    (214, 96, 11, "Mac software"),
+    (214, 96, 11, "Mac Apps"),
     (258, 29, 9, None),
     (368, 20, 15, None),
-    (500, 66, 11, "Python projects"),
+    (500, 66, 11, "Python Projects"),
     (543, 26, 8, None),
     (622, 16, 16, None),
-    (730, 126, 10, "Computational chemistry"),
+    (730, 126, 10, "Computational Chemistry"),
     (772, 40, 8, None),
     (842, 22, 10, None),
-    (912, 80, 11, "Academic aids"),
+    (912, 80, 11, "Academic Software"),
     (962, 18, 8, None),
 ]
 
